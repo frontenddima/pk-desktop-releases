@@ -1,2 +1,2 @@
 # pk-desktop-releases
-PK-desktop-releases
+ PK Desktop: installers and update files
